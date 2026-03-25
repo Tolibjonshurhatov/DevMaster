@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="./images/dev-logo-design-inspiration-for-a-unique-identity-modern-elegance-and-creative-design-watermark-your-success-with-the-striking-this-logo-vector.jpg">
+<link rel="icon" type="image/png" href="/dev-logo-design-inspiration-for-a-unique-identity-modern-elegance-and-creative-design-watermark-your-success-with-the-striking-this-logo-vector.jpg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="./css/style.css">
+<title>DevMaster</title>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbarr">
+
+<div class="nav-left">
+<img src="./images/dev-logo.png" alt="Site Logo" class="logo-img">
+<span class="logo-text">DevMaster</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="#hero">Asosiy</a></li>
+<li><a href="#courses">Kurslar</a></li>
+<li><a href="#features">Imkoniyatlar</a></li>
+<li><a href="#footer">Aloqa</a></li>
+</ul>
+
+<button class="login-btn" onclick="openLogin()">Login</button>
+
+<div id="userPanel" style="display:none;">
+<span id="profileName"></span>
+⭐ <span id="userRating">0</span>
+<button onclick="logout()">Logout</button>
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="hero">
+<h1>Dasturlashni Professional O‘rgan</h1>
+<p>Frontend va Backend kurslari bilan dasturlashni boshlang</p>
+<button class="hero-btn" onclick="scrollCourses()">Kurslarni ko‘rish</button>
+</section>
+
+<hr>
+
+<section class="how-section">
+
+<h2>Platforma qanday ishlaydi?</h2>
+
+<div class="how-grid">
+
+<div class="how-card">
+
+<div class="step">1</div>
+
+<h3>O'zingizga mos kursni tanlaysiz</h3>
+
+<img src="./images/rasm1.png" class="how-img">
+
+</div>
+
+
+<div class="how-card">
+
+<div class="step">2</div>
+
+<h3>Berilgan darslarni o‘rganib vazifalarni bajarasiz</h3>
+
+<img src="./images/rasm2.png" class="how-img">
+
+</div>
+
+
+<div class="how-card">
+
+<div class="step">3</div>
+
+<h3>Amaliy mashg‘ulotlarda qatnashib sertifikat olasiz</h3>
+
+<img src="./images/rasm3.png" class="how-img">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COURSES -->
+<section class="courses" id="courses">
+
+<h2>Kurslar</h2>
+
+<div class="course-grid">
+
+<div class="card">
+<img src="./images/frontend.png" alt="Frontend Course">
+<h3>Frontend Development</h3>
+<p>10 ta video dars</p>
+<button onclick="location.href='frontend.html'">Kirish</button>
+</div>
+
+<div class="card">
+<img src="./images/backend.png" alt="Backend Course">
+<h3>Backend Development</h3>
+<p>10 ta video dars</p>
+<button onclick="location.href='backend.html'">Kirish</button>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FRONTEND COURSE -->
+
+
+<hr>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+
+<h2 style="color: black;margin-bottom: 40px; ">Imkoniyatlar</h2>
+
+<div class="feature-grid">
+
+<div class="feature">🚀 Tez o‘rganish</div>
+<div class="feature">💻 Real loyiha</div>
+<div class="feature">📚 Video kurslar</div>
+<div class="feature">🎯 Portfolio tayyorlash</div>
+
+</div>
+
+</section>
+
+
+<section class="promo">
+
+<div class="promo-content">
+
+<h2>O‘z kelajagingizni qurishni hoziroq boshlang!</h2>
+
+<p>Frontend va Backend dasturlashni oson o‘rganing</p>
+
+<button class="promo-btn" onclick="scrollCourses()">Boshlash</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+
+<div class="footer-top">
+<img src="./images/dev-logo-footer.png" alt="Footer Logo" class="footer-logo">
+<span>DevMaster</span>
+</div>
+
+<nav class="navbar-footer" id="navbar">
+
+<ul class="footer-nav">
+    <li><a href="#home">Asosiy</a></li>
+    <li><a href="#courses">Kurslar</a></li>
+    <li><a href="#features">Imkoniyatlar</a></li>
+    <li><a href="#contact">Aloqa</a></li>
+</ul>
+
+</nav>
+
+<div class="footer-socials">
+<div class="main-section__social-networks">
+ <a href="https://t.me/backendfrontendt">
+    <i class="fa-brands fa-telegram"></i>
+ </a>
+<a href="https://www.youtube.com/channel/UCIuuOEX1LmV-xIZkvryFAFQ">
+    <i class="fa-brands fa-youtube"></i>
+</a>
+<a href="https://www.instagram.com/tolibjon_developer/">
+    <i class="fa-brands fa-instagram"></i>
+</a>
+</div>
+</div>
+
+<div class="footer-links">
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Service</a>
+</div>
+
+<p>© 2026 DevMaster LLC. Barcha huquqlar himoyalangan.</p>
+
+</footer>
+
+
+<!-- LOGIN MODAL -->
+<div id="loginModal">
+
+<input type="text" id="name" placeholder="Your name">
+
+<input type="email" id="email" placeholder="Email">
+
+<button type="button" onclick="login()">Login</button>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
